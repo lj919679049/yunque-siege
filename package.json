@@ -1,0 +1,25 @@
+{
+  "name": "yunque-siege",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "云阙战歌 · 迷你军团攻城大战，离线国风攻守策略游戏",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:web": "node tools/build.mjs --web",
+    "test": "node tests/game.mjs",
+    "test:story": "node tests/story.mjs 100 --full",
+    "test:flags": "node tests/flags.mjs",
+    "test:browser": "node tools/build.mjs && node tests/browser.mjs && node tests/layout.mjs",
+    "test:assets": "node tests/assets.mjs",
+    "preview": "python3 -m http.server 8762 --bind 127.0.0.1",
+    "package:source": "python3 tools/package.py"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.0",
+    "playwright": "^1.58.0"
+  }
+}

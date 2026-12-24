@@ -1,0 +1,9 @@
+# Regenerated outputs
+dist/
+work/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+*.log
